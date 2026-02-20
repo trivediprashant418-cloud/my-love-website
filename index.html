@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Small Question 💭</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Background Music -->
+<audio id="bgMusic" src="music.mp3" loop></audio>
+
+<!-- ================= INTRO QUESTION PAGE ================= -->
+
+<div class="intro">
+
+  <h1>Who is the most beautiful in this universe? 🌍✨</h1>
+
+  <div class="options">
+    <button onclick="wrongAnswer(this)">Cleopatra</button>
+    <button onclick="wrongAnswer(this)">Aphrodite</button>
+    <button onclick="wrongAnswer(this)">Princess Diana</button>
+  </div>
+
+  <p id="result"></p>
+
+  <!-- Heart animation container -->
+  <div id="heartContainer"></div>
+
+  <button id="revealBtn" onclick="startLove()" style="display:none;">
+    I have something for you ❤️
+  </button>
+
+</div>
+
+
+<!-- ================= LOVE WEBSITE ================= -->
+
+<div class="wrapper" style="display:none;">
+
+  <!-- PAGE 1 -->
+  <div class="section active">
+    <div class="text">
+      <div class="line">Anata wa watashi no kokoro no hikari ✨</div>
+      <div class="description">
+        You are the light of my heart. In every difficult moment,
+        your presence brings warmth and calmness.
+        When I look at you, I feel safe.
+        You are not just important to me —
+        you are the reason my world feels bright and meaningful.
+      </div>
+      <button onclick="nextPage()">Next ➜</button>
+    </div>
+    <div class="photo right"><img src="photo1.jpg"></div>
+  </div>
+
+  <!-- PAGE 2 -->
+  <div class="section">
+    <div class="text">
+      <div class="line">My heart chose you.</div>
+      <div class="description">
+        Out of billions of people in this world,
+        my heart naturally found its home in you.
+        It wasn’t forced. It wasn’t planned.
+        It simply knew that you are the one
+        I want beside me in every chapter of life.
+      </div>
+      <button onclick="nextPage()">Next ➜</button>
+    </div>
+    <div class="photo left"><img src="photo2.jpg"></div>
+  </div>
+
+  <!-- PAGE 3 -->
+  <div class="section">
+    <div class="text">
+      <div class="line">Kimi wa watashi no subete 💖</div>
+      <div class="description">
+        You are my everything —
+        my comfort after a long day,
+        my smile without reason,
+        and my future that I dream about quietly.
+        Life feels softer when you are near.
+      </div>
+      <button onclick="nextPage()">Next ➜</button>
+    </div>
+    <div class="photo right"><img src="photo3.jpg"></div>
+  </div>
+
+  <!-- PAGE 4 -->
+  <div class="section">
+    <div class="text">
+      <div class="line">If love had a face, it would look like you.</div>
+      <div class="description">
+        When I think about love,
+        I see your eyes, your smile,
+        and the way you care.
+        You define what love truly means in my life.
+      </div>
+      <button onclick="nextPage()">Next ➜</button>
+    </div>
+    <div class="photo left"><img src="photo4.jpg"></div>
+  </div>
+
+  <!-- PAGE 5 -->
+  <div class="section">
+    <div class="text">
+      <div class="line">I wish I were born in your eyes as a tear…</div>
+      <div class="description">
+        So I could live on your cheeks
+        and die on your lips,
+        just to stay close to you in the most gentle way.
+        Even a tear would feel lucky to belong to you.
+      </div>
+      <button onclick="nextPage()">Next ➜</button>
+    </div>
+    <div class="photo right"><img src="photo5.jpg"></div>
+  </div>
+
+  <!-- PAGE 6 -->
+  <div class="section">
+    <div class="text">
+      <div class="line">Daisuki dayo ❤️</div>
+      <div class="description">
+        I love you deeply —
+        not only in words,
+        but in silent thoughts,
+        in small actions,
+        and in every heartbeat that whispers your name.
+      </div>
+      <button onclick="nextPage()">Next ➜</button>
+    </div>
+    <div class="photo left"><img src="photo6.jpg"></div>
+  </div>
+
+  <!-- PAGE 7 -->
+  <div class="section">
+    <div class="text">
+      <div class="line">Arigatou for being in my life.</div>
+      <div class="description">
+        Thank you for loving me,
+        for understanding me,
+        and for standing beside me.
+        With you, even ordinary days feel special.
+      </div>
+      <button onclick="nextPage()">Next ➜</button>
+    </div>
+    <div class="photo right"><img src="photo7.jpg"></div>
+  </div>
+
+  <!-- PAGE 8 -->
+  <div class="section">
+    <div class="text">
+      <div class="line">You are my peace.</div>
+      <div class="description">
+        When the world feels loud,
+        you are my calm.
+        When life feels heavy,
+        you make everything lighter just by being there.
+      </div>
+      <button onclick="nextPage()">Next ➜</button>
+    </div>
+    <div class="photo left"><img src="photo8.jpg"></div>
+  </div>
+
+  <!-- PAGE 9 -->
+  <div class="section">
+    <div class="text">
+      <div class="line">In every lifetime, I would choose you.</div>
+      <div class="description">
+        Even if I had to search the entire universe,
+        I would still find my way back to you.
+        Because loving you feels natural,
+        like it was always meant to be.
+      </div>
+      <button onclick="nextPage()">Next ➜</button>
+    </div>
+    <div class="photo right"><img src="photo9.jpg"></div>
+  </div>
+
+  <!-- PAGE 10 -->
+  <div class="section">
+    <div class="text">
+      <div class="line">Watashi wa anata dake o aishite iru 💖</div>
+      <div class="description">
+        I love only you.
+        You are the only girl my heart has ever truly chosen.
+        And it will never choose anyone else.
+        Forever. Always. Only you.
+      </div>
+      <button onclick="nextPage()">Finish ❤️</button>
+    </div>
+    <div class="photo left"><img src="photo10.jpg"></div>
+  </div>
+
+</div>
+
+<!-- External JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
